@@ -1,0 +1,16 @@
+PEMBERITAHUAN PENTING
+==================================================
+
+Ampuh Drone Streamer
+Dikembangkan oleh Ampuh Studio (Powered by MediaMTX)
+
+Fitur Utama:
+- RTMP Server & WebRTC Ultra Low Latency
+- Output Fullscreen Langsung ke Layar Utama / Extend (HDMI Switcher)
+- Output Bersih ke vMix / OBS Browser Source
+- Sistem Aktivasi Lisensi Offline
+
+Kontak & Informasi Resmi:
+https://msha.ke/ampuh
+
+Klik "Next" untuk melanjutkan proses instalasi.
